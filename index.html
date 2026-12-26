@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            min-height: 100vh;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #00d4ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00d4ff;
+        }
+
+        /* Main section */
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .card {
+            max-width: 650px;
+            padding: 55px 40px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            animation: fadeIn 1s ease;
+        }
+
+        .card h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .card h1 span {
+            color: #00d4ff;
+        }
+
+        .card p {
+            font-size: 17px;
+            line-height: 1.7;
+            color: #d0d8e5;
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 14px 30px;
+            background: #00d4ff;
+            color: #141e30;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: translateY(-4px);
+            background: white;
+            box-shadow: 0 5px 20px #00d4ff55;
+        }
+
+        #result {
+            margin-top: 25px;
+            color: #00d4ff;
+            font-size: 18px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #aab5c5;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Mobile responsive */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .card {
+                padding: 35px 20px;
+            }
+
+            .card h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">MyWebsite.</div>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="card">
+            <h1>Build Something <span>Amazing!</span></h1>
+
+            <p>
+                Welcome to my modern website.
+                Explore beautiful designs, creative ideas
+                and interactive experiences built with
+                HTML, CSS and JavaScript.
+            </p>
+
+            <button onclick="showMessage()">
+                Get Started →
+            </button>
+
+            <div id="result"></div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 MyWebsite. All Rights Reserved.
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("result").innerHTML =
+                "🎉 Welcome! Let's build something great!";
+        }
+    </script>
+
+</body>
+</html>
